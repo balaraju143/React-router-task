@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+
+.userList {
+  list-style: none;
+  padding: 0;
+}
+
+.userList li {
+  padding: 10px;
+  margin: 5px;
+  background: white;
+  border-radius: 5px;
+}
+
+.userList a {
+  text-decoration: none;
+  color: #333;
+}
+
+.details {
+  width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
